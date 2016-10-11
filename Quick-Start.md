@@ -8,7 +8,7 @@
 ## Usage Instructions ##
 1. Clone the repository or download the scripts.
 
-⋅⋅⋅The repository contains the following directories:
+The repository contains the following directories:
 * common - the knowledge resource class, which is used by other models to save the path data from the corpus.
 * corpus - code for parsing the corpus and extracting paths.
 * dataset - the datasets used in the paper.
@@ -26,7 +26,7 @@ The following datasets are used in the paper, and are available in the datasets 
 * EVALution ([Santus et al., 2015](http://www.aclweb.org/anthology/W15-4208))
 * ROOT09 ([Santus et al., 2016](http://arxiv.org/abs/1603.08702))
 
-⋅⋅⋅Alternatively, you can provide your own dataset. The directory needs to contain 3 files, whose names end with '_train.tsv', '_val.tsv', and '_test.tsv' for the train, validation, and test sets respectively. Each line is a separate entry, formatted as `x\ty\trelation`.
+Alternatively, you can provide your own dataset. The directory needs to contain 3 files, whose names end with '_train.tsv', '_val.tsv', and '_test.tsv' for the train, validation, and test sets respectively. Each line is a separate entry, formatted as `x\ty\trelation`.
 
 - Train the model with the following command:
 

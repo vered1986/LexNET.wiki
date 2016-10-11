@@ -16,7 +16,7 @@ The repository contains the following directories:
 
 ### 2. Get a parsed corpus, by either:
 * Downloading the corpus used in the paper: We used the English Wikipedia dump from May 2015 as the corpus. We computed the paths between the most frequent unigrams, bigrams and trigrams in Wikipedia (based on [GloVe](http://nlp.stanford.edu/data/glove.6B.zip) vocabulary and the most frequent 100k bigrams and trigrams). The files for the Wiki corpus are available [here](https://drive.google.com/folderview?id=0B0kBcFEBhcbhdXBTOVRRbThOVDg&usp=sharing).
-* Creating a custom parsed corpus: run the script `parse_wikipedia` and then `create_resource_from_corpus`. The first script creates a triplet file of the paths, formatted as: `x\ty\tpath`. The second script creates the .db files under the provided directory. Use the -h or --help option for more information (or see the [Detailed Guide](https://github.com/vered1986/LexNET/wiki/Detailed-Guide)).
+* Creating a custom parsed corpus: run the script `parse_wikipedia` and then `create_resource_from_corpus`. The first script creates a triplet file of the paths, formatted as: `x\ty\tpath`. The second script creates the .db files under the provided directory. See the [Detailed Guide](https://github.com/vered1986/LexNET/wiki/Detailed-Guide) for additional information.
 
 ### 3. Get a dataset:
 The folllowing datasets, used in the paper, are available in the datasets directory. Each dataset is split to train, test and validation sets.
@@ -31,6 +31,6 @@ Alternatively, you can provide your own dataset. The directory needs to contain 
 ### 4. Train the model:
 
 Run the script `train_integrated.py`. The script trains several models, tuning the word dropout rate and the learning rate using the validation set. The best performing model on the validation set is saved and evaluated on the test set.
-Use the -h or --help option for more information (or see the [Detailed Guide](https://github.com/vered1986/LexNET/wiki/Detailed-Guide)).
+See the [Detailed Guide](https://github.com/vered1986/LexNET/wiki/Detailed-Guide) for additional information.
 
 Since the datasets we used in this work differ from each other, we recommend training the model rather than using pretrained models. If you prefer using our pretrained models, some are available [here](https://drive.google.com/folderview?id=0B0kBcFEBhcbhQ3h6VDV2NFQ0SGc&usp=sharing).

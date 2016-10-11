@@ -9,10 +9,10 @@
 
 1. Clone the repository or download the scripts. 
 The repository contains the following directories:
-* common - the knowledge resource class, which is used by other models to save the path data from the corpus.
-* corpus - code for parsing the corpus and extracting paths.
-* dataset - the datasets used in the paper.
-* train - code for training and testing the LexNET model, and pre-trained models for the datasets (TBD).
+-common - the knowledge resource class, which is used by other models to save the path data from the corpus.
+-corpus - code for parsing the corpus and extracting paths.
+-dataset - the datasets used in the paper.
+-train - code for training and testing the LexNET model, and pre-trained models for the datasets.
 
 2. Get a parsed corpus, by either:
 * Downloading the corpus used in the paper: We used the English Wikipedia dump from May 2015 as the corpus. We computed the paths between the most frequent unigrams, bigrams and trigrams in Wikipedia (based on [GloVe](http://nlp.stanford.edu/data/glove.6B.zip) vocabulary and the most frequent 100k bigrams and trigrams). The files for the Wiki corpus are available [here](https://drive.google.com/folderview?id=0B0kBcFEBhcbhdXBTOVRRbThOVDg&usp=sharing).

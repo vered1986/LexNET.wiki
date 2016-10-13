@@ -38,7 +38,7 @@ To train a **LexNET** model (the integrated model), run the folllowing command:
 
 Where:
 * `corpus_prefix` is the file path and prefix of the corpus files, e.g. `corpus/wiki`, such that the directory corpus contains the `wiki_*.db` files created by `create_resource_from_corpus.py`.
-* `dataset_prefix` is the file path of the dataset files, e.g. `dataset/combined`, such that this directory contains 3 files: `train.tsv`, `test.tsv` and `val.tsv`.
+* `dataset_prefix` is the file path of the dataset files, such that this directory contains 4 files: `train.tsv`, `test.tsv` and `val.tsv` for the train, test and validation sets, respectively, and `relations.txt`, a file containing the relations in the dataset, each in a separate line. It can be created with the following command: `cut -f3 -d$'\t' train.tsv | sort -u > relations.txt`.
 * `model_prefix_file` is the output directory and prefix for the model files. The model is saved in 3 files: `.model`, `.params` and `.dict.`
 In addition, the test set predictions are saved in `.predictions`, and the prominent paths are saved to `.paths`.
 * `embeddings_file` is the pre-trained word embeddings file, in txt format (i.e., every line consists of the word, followed by a space, and its vector. See [GloVe](http://nlp.stanford.edu/data/glove.6B.zip) for an example.)

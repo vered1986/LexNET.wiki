@@ -4,7 +4,15 @@
 
 The **LexNET** corpus is used to extract connecting dependency paths between target words. You can get it in one of the following ways:
 
-* Download the corpus used in the paper: we used the English Wikipedia dump from May 2015 (available [here](https://dumps.wikimedia.org/)), and converted the XML dump to a text corpus using the code from [here](http://trulymadlywordly.blogspot.co.il/2011/03/creating-text-corpus-from-wikipedia.html).
+* Download the corpus used in the paper: we used the English Wikipedia dump from May 2015 (available [here](https://dumps.wikimedia.org/)). You will need to convert the XML to text, which you can do with [WikiExtractor](https://github.com/attardi/wikiextractor):
+
+```
+git clone https://github.com/attardi/wikiextractor.git;
+wget https://dumps.wikimedia.org/enwiki/[some_date]/enwiki-[some_date]-pages-meta-current.xml.bz2;
+mkdir text;
+python wikiextractor/WikiExtractor.py --processes 20 -o text/ wiki_dump.bz2;
+cat text/*/* > wiki_text;
+```
 
 * We computed the paths between the most frequent unigrams, bigrams and trigrams in Wikipedia (based on [GloVe](http://nlp.stanford.edu/data/glove.6B.zip) vocabulary and the most frequent 100k bigrams and trigrams). The files for the Wiki corpus are available [here](https://drive.google.com/folderview?id=0B0kBcFEBhcbhdXBTOVRRbThOVDg&usp=sharing).
 

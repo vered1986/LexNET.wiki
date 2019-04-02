@@ -8,7 +8,7 @@ The **LexNET** corpus is used to extract connecting dependency paths between tar
 
 ```
 git clone https://github.com/attardi/wikiextractor.git;
-wget https://dumps.wikimedia.org/enwiki/[some_date]/enwiki-[some_date]-pages-meta-current.xml.bz2;
+wget https://dumps.wikimedia.org/enwiki/[some_date]/enwiki-[some_date]-pages-articles-multistream.xml.bz2;
 mkdir text;
 python wikiextractor/WikiExtractor.py --processes 20 -o text/ wiki_dump.bz2;
 cat text/*/* > wiki_text;
